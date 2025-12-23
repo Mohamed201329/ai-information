@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الذكاء الاصطناعي (AI)</title>
+    <meta
+      name="description"
+      content="موقع تعريفي بسيط يشرح مفهوم الذكاء الاصطناعي وتطبيقاته ومزاياه وتحدياته."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+ 
+  </head >
+  <body >
+    <header class="main-header">
+      <div class="container header-content">
+        <div class="logo">
+          <span class="logo-mark">AI</span>
+          <span class="logo-text" data-i18n="logo.text">الذكاء الاصطناعي</span>
+        </div>
+        <nav class="nav" id="primaryNav">
+          <a href="#intro" data-i18n="nav.home">الرئيسية</a>
+          <a href="#what-is-ai" data-i18n="nav.whatIsAi">ما هو الذكاء الاصطناعي؟</a>
+          <a href="#applications" data-i18n="nav.apps">التطبيقات</a>
+          <a href="#advantages-risks" data-i18n="nav.advRisks">المزايا والتحديات</a>
+          <a href="#future" data-i18n="nav.future">مستقبل AI</a>
+          <a href="#about-us" data-i18n="nav.about">من نحن؟</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            id="menuToggle"
+            class="menu-toggle"
+            type="button"
+            aria-label="فتح القائمة"
+            aria-controls="primaryNav"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+          <button
+            id="langToggle"
+            class="lang-toggle"
+            type="button"
+            aria-label="تغيير اللغة"
+          >
+            AR
+          </button>
+          <button
+            id="themeToggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="تبديل بين الوضع الفاتح والداكن"
+          >
+            🌙
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- قسم المقدمة -->
+      <section id="intro" class="hero">
+        <div class="container hero-content">
+          <div class="hero-text">
+            <h1 data-i18n="hero.title">اكتشف عالم الذكاء الاصطناعي</h1>
+            <p data-i18n="hero.text">
+              الذكاء الاصطناعي لم يعد مجرد فكرة خيالية في الأفلام، بل أصبح جزءًا من
+              حياتنا اليومية؛ من الهواتف الذكية إلى السيارات الذاتية القيادة.
+            </p>
+            <div class="hero-actions">
+              <a href="#what-is-ai" class="btn primary" data-i18n="hero.cta1" style="color: rgb(0, 0, 0);
+              background-color: rgb(80, 80, 250);">ابدأ من هنا</a>
+              <a href="#applications" class="btn primary" data-i18n="hero.cta2" style="color: rgb(0, 0, 0); background-color: rgb(80, 80, 250);">استكشف التطبيقات</a>
+              <a href="gallery.html" class="btn primary gallery-btn" data-i18n="hero.galleryCta" style="color: rgb(0, 0, 0); background-color: rgb(80, 80, 250);">
+                معرض صور AI
+              </a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="ai-orbit">
+              <div class="ai-core">AI</div>
+              <span class="orbit-dot dot-1"></span>
+              <span class="orbit-dot dot-2"></span>
+              <span class="orbit-dot dot-3"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ما هو الذكاء الاصطناعي -->
+      <section id="what-is-ai" class="section">
+        <div class="container">
+          <h2 class="section-title" data-i18n="what.title">ما هو الذكاء الاصطناعي؟</h2>
+          <p class="section-intro" data-i18n="what.text">
+            الذكاء الاصطناعي هو فرع من علوم الحاسوب يهدف إلى إنشاء أنظمة قادرة على
+            أداء مهام تتطلب عادةً ذكاءً بشريًا، مثل الفهم والتعلّم واتخاذ القرار.
+          </p>
+          <div class="grid two-columns">
+            <article class="card">
+              <h3 data-i18n="what.card1.title">قدرات تشبه الإنسان</h3>
+              <p data-i18n="what.card1.text">
+                تهدف أنظمة الذكاء الاصطناعي إلى محاكاة قدرات البشر مثل
+                <strong>التعرّف على الصور والأصوات</strong>،
+                <strong>فهم اللغة الطبيعية</strong>،
+                و<strong>التعلّم من التجربة</strong>.
+              </p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="what.card2.title">أنواع الذكاء الاصطناعي</h3>
+              <ul>
+                <li data-i18n="what.card2.li1"><strong>الذكاء الاصطناعي الضيق (Narrow AI):</strong> مخصص لمهمة محددة مثل الترجمة أو التعرّف على الوجوه.</li>
+                <li data-i18n="what.card2.li2"><strong>الذكاء العام (AGI):</strong> مستوى نظري يستطيع أداء أي مهمة عقلية يستطيع الإنسان القيام بها.</li>
+                <li data-i18n="what.card2.li3"><strong>الذكاء الفائق (Super AI):</strong> يتفوّق على البشر في جميع المجالات، وهو ما يزال محل نقاش وبحث.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- كيف يعمل الذكاء الاصطناعي -->
+      <section id="how-ai-works" class="section alt">
+        <div class="container">
+          <h2 class="section-title" data-i18n="how.title">كيف يعمل الذكاء الاصطناعي؟</h2>
+          <p class="section-intro" data-i18n="how.text">
+            تعتمد أنظمة الذكاء الاصطناعي في الأساس على البيانات والخوارزميات؛ كلما كانت
+            البيانات أوضح وأكثر تنوعًا، كان بإمكان النموذج التعلّم واتخاذ قرارات أفضل.
+          </p>
+          <div class="grid three-columns">
+            <article class="card">
+              <h3 data-i18n="how.card1.title">البيانات (Data)</h3>
+              <p data-i18n="how.card1.text">
+                يتعلّم الذكاء الاصطناعي من أمثلة كثيرة، مثل صور، نصوص، أو تسجيلات صوتية.
+                يتم استخدام هذه البيانات لتدريب النموذج حتى يتعرّف على الأنماط والاختلافات.
+              </p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="how.card2.title">الخوارزميات (Algorithms)</h3>
+              <p data-i18n="how.card2.text">
+                الخوارزمية هي مجموعة من الخطوات الرياضية والمنطقية تخبر النظام كيف يعالج
+                البيانات، مثل خوارزميات التعلّم الآلي والشبكات العصبية.
+              </p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="how.card3.title">أنواع التعلّم</h3>
+              <ul>
+                <li data-i18n="how.card3.li1">تعلّم تحت الإشراف: نزوّد النظام بأمثلة ومعها الإجابات الصحيحة.</li>
+                <li data-i18n="how.card3.li2">تعلّم بدون إشراف: يكتشف النظام الأنماط في البيانات دون وجود إجابات جاهزة.</li>
+                <li data-i18n="how.card3.li3">تعلّم مع التعزيز: يتعلّم النظام عبر التجربة والخطأ والحصول على مكافآت أو عقوبات.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- التطبيقات -->
+      <section id="applications" class="section alt">
+        <div class="container">
+          <h2 class="section-title" data-i18n="apps.title">أهم تطبيقات الذكاء الاصطناعي</h2>
+          <p class="section-intro" data-i18n="apps.text">
+            يستخدم الذكاء الاصطناعي اليوم في مجالات واسعة، وغالبًا دون أن نلاحظ ذلك
+            بشكل مباشر.
+          </p>
+          <div class="grid three-columns">
+            <article class="card">
+              <h3 data-i18n="apps.card1.title">الصحة</h3>
+              <p data-i18n="apps.card1.text">
+                مساعدة الأطباء في تشخيص الأمراض، تحليل الصور الطبية، التنبؤ بالمضاعفات،
+                وتطوير أدوية جديدة بسرعة أكبر.
+              </p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="apps.card2.title">النقل</h3>
+              <p data-i18n="apps.card2.text">
+                السيارات ذاتية القيادة، أنظمة الملاحة الذكية، وتحسين حركة المرور
+                باستخدام تحليل البيانات في الوقت الحقيقي.
+              </p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="apps.card3.title">الأعمال والتجارة</h3>
+              <p data-i18n="apps.card3.text">
+                روبوتات الدردشة لخدمة العملاء، التوصيات في المتاجر الإلكترونية، تحليل
+                سلوك المستهلك، وأتمتة العمليات المتكررة.
+              </p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="apps.card4.title">التعليم</h3>
+              <p data-i18n="apps.card4.text">
+                أنظمة تعليمية ذكية تكيف المحتوى مع مستوى الطالب، تقييم تلقائي، ومساعدة
+                في اكتشاف نقاط الضعف والقوة.
+              </p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="apps.card5.title">الترفيه</h3>
+              <p data-i18n="apps.card5.text">
+                أنظمة التوصية في المنصات مثل الفيديو والموسيقى، توليد محتوى جديد، وألعاب
+                فيديو تتكيّف مع أسلوب اللاعب.
+              </p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="apps.card6.title">الأمن السيبراني</h3>
+              <p data-i18n="apps.card6.text">
+                كشف محاولات الاختراق، تحليل الأنماط غير الطبيعية، والتعامل مع التهديدات
+                بشكل أسرع من الطرق التقليدية.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- المزايا والتحديات -->
+      <section id="advantages-risks" class="section">
+        <div class="container">
+          <h2 class="section-title" data-i18n="adv.title">المزايا والتحديات</h2>
+          <div class="grid two-columns">
+            <article class="card">
+              <h3 data-i18n="adv.card1.title">المزايا</h3>
+              <ul>
+                <li data-i18n="adv.card1.li1">زيادة الكفاءة والإنتاجية في مختلف القطاعات.</li>
+                <li data-i18n="adv.card1.li2">إمكانية تحليل كميات ضخمة من البيانات بسرعة.</li>
+                <li data-i18n="adv.card1.li3">تقليل الأخطاء البشرية في العمليات المتكررة.</li>
+                <li data-i18n="adv.card1.li4">فتح مجالات جديدة للبحث والابتكار.</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3 data-i18n="adv.card2.title">التحديات والمخاطر</h3>
+              <ul>
+                <li data-i18n="adv.card2.li1">فقدان بعض الوظائف بسبب الأتمتة.</li>
+                <li data-i18n="adv.card2.li2">قضايا الخصوصية وحماية البيانات الشخصية.</li>
+                <li data-i18n="adv.card2.li3">التحيّز في الخوارزميات إذا كانت البيانات غير عادلة.</li>
+                <li data-i18n="adv.card2.li4">أسئلة أخلاقية حول حدود استخدام الذكاء الاصطناعي.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- مستقبل AI -->
+      <section id="future" class="section alt">
+        <div class="container">
+          <h2 class="section-title" data-i18n="future.title">مستقبل الذكاء الاصطناعي</h2>
+          <p class="section-intro" data-i18n="future.text">
+            من المتوقع أن يستمر الذكاء الاصطناعي في النمو والتطور بسرعة، مع تأثير
+            متزايد على الاقتصاد والمجتمع والحياة اليومية.
+          </p>
+          <div class="grid two-columns">
+            <article class="card">
+              <h3 data-i18n="future.card1.title">فرص جديدة</h3>
+              <p data-i18n="future.card1.text">
+                سيوفّر الذكاء الاصطناعي وظائف جديدة في مجالات تطوير النظم، تحليل
+                البيانات، وأخلاقيات التقنية، بالإضافة إلى حلول مبتكرة للتحديات
+                العالمية مثل التغيّر المناخي والرعاية الصحية.
+              </p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="future.card2.title">مسؤولية مشتركة</h3>
+              <p data-i18n="future.card2.text">
+                يتطلب استخدام الذكاء الاصطناعي بشكل آمن وأخلاقي تعاونًا بين الحكومات،
+                الشركات، الباحثين، والأفراد لوضع قوانين وضوابط واضحة.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- من نحن -->
+      <section id="about-us" class="section">
+        <div class="container">
+          <h2 class="section-title" data-i18n="about.title">من نحن؟</h2>
+          <p class="section-intro" data-i18n="about.text">
+            نحن فريق طلابي مكوّن من فردين يعمل على هذا المشروع ضمن متطلبات
+            مادة تكنولوجيا المعلومات.
+          </p>
+          <div class="grid two-columns">
+            <article class="card">
+              <h3 data-i18n="about.teamTitle">أعضاء الفريق</h3>
+              <ul>
+                <li data-i18n="about.member1">1- أحمد بكّار</li>
+                <li data-i18n="about.member2">2- محمد عبد السميع</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3 data-i18n="about.projectTitle">عن المشروع</h3>
+              <p data-i18n="about.projectBody">
+                هذا الموقع هو مشروع لمادة <strong>تكنولوجيا المعلومات</strong>، يهدف إلى
+                تقديم شرح مبسّط حول مفهوم الذكاء الاصطناعي وتطبيقاته ومزاياه وتحدياته،
+                مع أمثلة وصور توضيحية.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="main-footer">
+      <div class="container footer-content">
+        <p data-i18n="footer.title">موقع تعريفي بسيط عن الذكاء الاصطناعي (AI)</p>
+      </div>
+    </footer>
+
+    <button id="scrollTopBtn" class="scroll-top" aria-label="العودة للأعلى">
+      ↑
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
